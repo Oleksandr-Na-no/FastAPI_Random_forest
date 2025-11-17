@@ -1,11 +1,10 @@
-Щоб запустити:
+## **Щоб запустити:**
 uvicorn main:app --reload
-щоб натринувати модель:
+## **Щоб натренувати модель:**
 POST /train-model
-щоб зробити передбачення:
-POST /predict 
-+ json peyload
-приклад:
+## **Щоб зробити передбачення:**
+POST /predict + json peyload
+приклад peyload:
 {
   "Gender": 0,
   "Ever_Married": 0,
@@ -17,3 +16,8 @@ POST /predict
   "Family_Size": 0.375,
   "Var_1": 0.5
 }
+
+## **BD діаграма**
+  <img src="https://github.com/Oleksandr-Na-no/FastAPI_Random_forest/blob/main/bd_diagram.png" width="600" />
+  
+  https://github.com/Oleksandr-Na-no/FastAPI_Random_forest/blob/main/bd_diagram.png
